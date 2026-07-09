@@ -1,0 +1,8 @@
+[
+  {"month": "Aug", "occupancy": 91, "revenue": 48200, "avg_rent": 2150},
+  {"month": "Sep", "occupancy": 88, "revenue": 46100, "avg_rent": 2120},
+  {"month": "Oct", "occupancy": 85, "revenue": 43800, "avg_rent": 2095},
+  {"month": "Nov", "occupancy": 82, "revenue": 42100, "avg_rent": 2080},
+  {"month": "Dec", "occupancy": 79, "revenue": 39500, "avg_rent": 2050},
+  {"month": "Jan", "occupancy": 84, "revenue": 41700, "avg_rent": 2075}
+]

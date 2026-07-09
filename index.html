@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rental Analytics Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Rental Analytics Dashboard</h1>
+    <p>Portfolio occupancy, revenue, and average rent trends for multi-family properties.</p>
+  </header>
+
+  <section class="grid" id="kpis"></section>
+
+  <section class="chart-wrap">
+    <h2>Occupancy &amp; Revenue</h2>
+    <canvas id="chart" width="900" height="280"></canvas>
+  </section>
+
+  <table>
+    <thead>
+      <tr><th>Month</th><th>Occupancy %</th><th>Revenue</th><th>Avg Rent</th></tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>
